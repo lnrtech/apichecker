@@ -92,7 +92,7 @@ The easiest way to deploy your application is to use the [Vercel Platform](https
 ## Connect
 
 - **Discord**: [Join our server](https://discord.gg/jF7UCVVcw8)
-- **Website**: [sysfail.site](https://lnrtech.dev)
+- **Website**: [lnrtech.dev](https://lnrtech.dev)
 
 ## License
 
