@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-dark-700 text-dark-50 antialiased scroll-smooth;
+  }
+  
+  body {
+    @apply bg-dark-700 text-dark-50 min-h-screen;
+    background-image: linear-gradient(to bottom right, rgba(15, 23, 42, 0.9), rgba(10, 15, 29, 1));
+    background-attachment: fixed;
+  }
+  
+  ::selection {
+    @apply bg-accent-blue/30 text-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-medium tracking-tight;
+  }
+  
+  /* Better focus styling for keyboard users */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-primary ring-offset-1 ring-offset-dark-700;
+  }
+  
+  /* Form elements styling */
+  input, textarea, select {
+    @apply bg-dark-700 text-dark-50;
+  }
+  
+  option {
+    @apply bg-dark-700 text-dark-50;
+  }
+  
+  /* Make sure placeholders are visible on dark backgrounds */
+  ::placeholder {
+    @apply text-dark-300;
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-dark-600;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-dark-400 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-dark-300;
+  }
+}
+
+@layer components {
+  .container {
+    @apply px-4 mx-auto max-w-7xl;
+  }
+  
+  .btn {
+    @apply px-6 py-2 font-medium rounded-lg transition-all duration-300;
+  }
+  
+  .btn-primary {
+    @apply bg-primary text-dark-800 hover:bg-blue-600 hover:shadow-glow;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary text-dark-800 hover:bg-green-600;
+  }
+  
+  .btn-outline {
+    @apply border border-primary/70 text-primary hover:bg-primary/10 hover:border-primary;
+  }
+  
+  .section {
+    @apply py-16 md:py-24;
+  }
+  
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold mb-6 text-center;
+  }
+  
+  .card {
+    @apply bg-dark-600/50 backdrop-blur-sm border border-dark-500/50 rounded-xl overflow-hidden transition-all duration-300;
+  }
+  
+  .card-hover {
+    @apply hover:border-dark-400/70 hover:shadow-md hover:shadow-dark-900/50;
+  }
+  
+  .glass {
+    @apply bg-dark-600/30 backdrop-blur-md border border-dark-500/50;
+  }
+  
+  .input {
+    @apply bg-dark-700 border border-dark-400 rounded-lg px-4 py-2 focus:ring-1 focus:ring-primary focus:border-primary transition-all duration-200 text-dark-50;
+  }
+  
+  /* Subtle dividers */
+  .divider {
+    @apply border-t border-dark-500/50 my-4;
+  }
+  
+  /* Gradients */
+  .text-gradient {
+    @apply text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent-indigo;
+  }
+  
+  .border-gradient {
+    border-image: linear-gradient(to right, theme('colors.primary'), theme('colors.accent.indigo')) 1;
+  }
+} 

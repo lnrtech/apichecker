@@ -1,0 +1,50 @@
+{
+  "name": "apichecker",
+  "version": "1.0.0",
+  "description": "A modern, dark-themed API testing and monitoring tool",
+  "private": true,
+  "author": {
+    "name": "Daniel",
+    "url": "https://github.com/awsamboi"
+  },
+  "homepage": "https://sysfail.site",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/awsamboi/apichecker"
+  },
+  "keywords": [
+    "api",
+    "testing",
+    "monitoring",
+    "nextjs",
+    "react",
+    "tailwindcss",
+    "typescript"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@heroicons/react": "^1.0.6",
+    "framer-motion": "^10.16.5",
+    "next": "^14.0.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^5.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.9.4",
+    "@types/react": "^18.2.38",
+    "@types/react-dom": "^18.2.17",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.54.0",
+    "eslint-config-next": "^14.0.3",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.3.5",
+    "typescript": "^5.3.2"
+  },
+  "license": "MIT"
+}
